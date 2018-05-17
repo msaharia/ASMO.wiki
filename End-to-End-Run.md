@@ -3,8 +3,8 @@
 * `qsub pbs.sh` for submitting the run
 
 # Parameters
-aquiferBaseflowRate ABFRTEMP   0.0      0.1.  
-aquiferScaleFactor ASFTEMP    0.1      100.0
+aquiferBaseflowRate | ABFRTEMP   0.0      0.1.  
+aquiferScaleFactor | ASFTEMP    0.1      100.0
 summerLAI  SLAITEMP   0.01     10.0
 KSoil KSOILTEMP  0.0000001 0.00001
 Field Capacity FCTEMP     0.0      1.0
