@@ -1,15 +1,14 @@
+# Data flow
+* `pbs.sh` calls `/glade/u/home/manab/fcast/ASMO/summa/summa_ASMO.py`
+* `summa_ASMO.py` calls `ASMO.optimization` routine in `/glade/u/home/manab/fcast/ASMO/src/ASMO.py`
+    * This creates (params*10, params) size of Ninit. E.g., for 7 parameters, it will be (70,7)
+    * Xinit creates the initial lattice of (70, 7) size using `GoodLatticePointsDesign (sampling.glp`
+
+
 # Full-run
 * Switch to `summa2` branch.
 * `qsub pbs.sh` for submitting the run
 
-# Parameters
-aquiferBaseflowRate ABFRTEMP   0.0      0.1.  
-aquiferScaleFactor ASFTEMP    0.1      100.0
-summerLAI  SLAITEMP   0.01     10.0
-KSoil KSOILTEMP  0.0000001 0.00001
-Field Capacity FCTEMP     0.0      1.0
-Soil Storage SSTEMP     0.00001 0.0000001
-canopyWettingFactor CWFTEMP    0.0      1.0
 
 
 # Notes
